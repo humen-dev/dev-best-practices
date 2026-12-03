@@ -1,5 +1,5 @@
 site_name: Dev Best Practices
-site_description: Team notes on development best practices and tips
+site_description: Engineering notes on development best practices and tips
 
 # No `nav:` on purpose: MkDocs builds the menu from the docs/ folder tree,
 # so a new page shows up without editing this file.
