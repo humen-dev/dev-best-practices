@@ -1,7 +1,7 @@
 # Dev Best Practices
 
-Short, practical notes on how we build software: patterns that work,
-pitfalls we hit, and settings worth copying.
+Engineering notes on building software: patterns that work,
+pitfalls worth knowing, and settings worth copying.
 
 ## Sections
 
