@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-A knowledge base of development best practices and tips (backend/Django, frontend, GitHub, security),
+A knowledge base of development best practices and tips (backend/Django, GitHub; frontend and security planned),
 published as an MkDocs site with the Material theme to https://humen-dev.github.io/dev-best-practices/.
 There is no application code: the content is Markdown in `docs/`.
 
