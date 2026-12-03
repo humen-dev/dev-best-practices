@@ -9,13 +9,12 @@ docs/
 ├── backend/
 │   └── django/
 │       └── orm-n-plus-one.md
-├── frontend/
-├── github/
-└── security/
+└── github/
 ```
 
 - File names are lowercase and hyphen-separated: `orm-n-plus-one.md`.
 - A new folder needs an `index.md` that says what the folder covers.
+  Add the folder together with its first note, not as an empty placeholder.
 - The site menu is built from the folder tree, so you do not edit `mkdocs.yml`.
 
 ## Note template
